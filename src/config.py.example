@@ -1,0 +1,12 @@
+# Configuration file
+
+PORCUPINE_ACCESS_KEY = 
+
+# Xunfei API Credentials
+XF_APP_ID = 
+XF_API_SECRET = 
+XF_API_KEY = 
+
+# MiniMax LLM Credentials
+LLM_BASE_URL = "https://api.minimaxi.com/v1"
+LLM_API_KEY = 
